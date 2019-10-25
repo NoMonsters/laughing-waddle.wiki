@@ -1,0 +1,1 @@
+This full scale 1800mm wingspan Skyhunter is the most classical FPV airframe for long time, long distance and heavy load FPV flying, the unique twin-boom tail wing design makes the skyhunter flying super stable, the 1800mm large wingspan provide high effi
